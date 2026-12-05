@@ -1,0 +1,15 @@
+all:
+mutility/parquetry 427 329
+mod:
+github.com/mutility/parquetry 427 329
+root:
+github.com/mutility/parquetry 427 329
+pkg:
+github.com/mutility/parquetry 427 329
+file:
+github.com/mutility/parquetry/write_csv.go 29 25
+github.com/mutility/parquetry/main.go 184 150
+github.com/mutility/parquetry/write_json.go 20 16
+github.com/mutility/parquetry/reshape.go 82 68
+github.com/mutility/parquetry/filter.go 26 20
+github.com/mutility/parquetry/types.go 86 50
